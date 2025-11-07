@@ -11,11 +11,11 @@
 **Scope focus:** UX + Architecture prep (UI mocks, storyboards, connectivity)
 
 **User Stories Planned and Assigned (with estimated time cost)**
-- **Pratyush:** Design UI + stub writes for join/leave waitlist — **US 01.01.01, US 01.01.02** *(6h)*
-- **Vrinda:** Event list & filters UI scaffolding — **US 01.01.03, US 01.02.01** *(6h)*
-- **Kabir:** Profile form + details view wiring — **US 01.02.02 (update), US 01.06.02** *(6h)*
-- **Tharushi:** Event creation form + QR preview; registration window UI — **US 02.01.01, US 02.01.04** *(6h)*
-- **Kanav:** Capacity rules & replacement flow draft — **US 02.03.01, US 02.05.03** *(6h)*
+- **Pratyush:** Design UI + stub writes for join/leave waitlist - **US 01.01.01, US 01.01.02** *(6h)*
+- **Vrinda:** Event list & filters UI scaffolding - **US 01.01.03, US 01.02.01** *(6h)*
+- **Kabir:** Profile form + details view wiring - **US 01.02.02 (update), US 01.06.02** *(6h)*
+- **Tharushi:** Event creation form + QR preview; registration window UI - **US 02.01.01, US 02.01.04** *(6h)*
+- **Kanav:** Capacity rules & replacement flow draft - **US 02.03.01, US 02.05.03** *(6h)*
 - **Manas:** Firebase project + dev rules; CI pipeline; seed script *(5h)*
 
 ### Sprint Retrospective
@@ -70,12 +70,12 @@
 **Scope focus:** Polish for Part 3 checkpoint; extend coverage; demo readiness
 
 **User Stories Planned and Assigned (with estimated time cost)**
-- **Pratyush:** Hardening join/leave; add history hook — **US 01.01.01, US 01.01.02, US 01.02.03 (if time)** *(8h)*
-- **Vrinda:** Event list perf + filter basics — **US 01.01.03, US 01.02.01** *(8h)*
-- **Kabir:** Notifications opt‑out; second‑chance selection — **US 01.04.03, US 01.05.01** *(8h)*
-- **Tharushi:** Poster upload/update; QR scan confirm — **US 02.04.01, US 02.04.02** *(9h)*
-- **Kanav:** Geo map + toggle; invited list + CSV export — **US 02.02.02, US 02.02.03, US 02.06.01, US 02.06.05** *(12h)*
-- **Manas:** Admin remove entrants/images; finalize CI + rules — **US 03.02.01, US 03.03.01** *(8h)*
+- **Pratyush:** Hardening join/leave; add history hook - **US 01.01.01, US 01.01.02, US 01.02.03 (if time)** *(8h)*
+- **Vrinda:** Event list perf + filter basics - **US 01.01.03, US 01.02.01** *(8h)*
+- **Kabir:** Notifications opt‑out; second‑chance selection - **US 01.04.03, US 01.05.01** *(8h)*
+- **Tharushi:** Poster upload/update; QR scan confirm - **US 02.04.01, US 02.04.02** *(9h)*
+- **Kanav:** Geo map + toggle; invited list + CSV export - **US 02.02.02, US 02.02.03, US 02.06.01, US 02.06.05** *(12h)*
+- **Manas:** Admin remove entrants/images; finalize CI + rules - **US 03.02.01, US 03.03.01** *(8h)*
 
 ### Sprint Retrospective
 **What went well?** Stabilized core flows; documentation (UML, Javadoc, storyboards) now aligned with code.**What could be improved?** More automation for demo data; earlier integration testing on lab machines.
