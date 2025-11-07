@@ -41,12 +41,12 @@
 **Scope focus:** Implement ~half of MUST stories with Firestore; start tests/UML
 
 **User Stories Planned and Assigned (with estimated time cost)**
-- **Pratyush:** Implement join/leave waitlist (optimistic UI, undo) — **US 01.01.01, US 01.01.02** *(10h)*
-- **Vrinda:** Invitation accept/decline flows — **US 01.05.02, US 01.05.03** *(10h)*
-- **Kabir:** Profile update + signup from details (QR deep link) — **US 01.02.02, US 01.06.02** *(10h)*
-- **Tharushi:** Create event (server-side QR payload) + enforce registration window — **US 02.01.01, US 02.01.04** *(10h)*
-- **Kanav:** Capacity limit + replacement draw — **US 02.03.01, US 02.05.3** *(11h)*
-- **Manas:** Admin remove events + CI enhancements — **US 03.01.01** *(8h)*
+- **Pratyush:** Implement join/leave waitlist (optimistic UI, undo) - **US 01.01.01, US 01.01.02** *(10h)*
+- **Vrinda:** Invitation accept/decline flows - **US 01.05.02, US 01.05.03** *(10h)*
+- **Kabir:** Profile update + signup from details (QR deep link) - **US 01.02.02, US 01.06.02** *(10h)*
+- **Tharushi:** Create event (server-side QR payload) + enforce registration window - **US 02.01.01, US 02.01.04** *(10h)*
+- **Kanav:** Capacity limit + replacement draw - **US 02.03.01, US 02.05.3** *(11h)*
+- **Manas:** Admin remove events + CI enhancements - **US 03.01.01** *(8h)*
 
 ### Sprint Retrospective
 **What went well?** Delivered vertical slices for Entrant join/leave and Organizer create event; added first intent/unit tests.**What could be improved?** Earlier pairing on high‑risk stories; expand test data realism.
