@@ -112,7 +112,7 @@
 - Tests, UML, and storyboards must be continuously updated.
 - Backlog must have labels, assignments, and clear statuses.
 
-### Nov 18 – Individual Responsibilities:
+### Individual Responsibilities:
 - **Vrinda:** review Kanav’s PR and push to main; implement notifications (selected/not selected, opt-in/opt-out); update backlog.  
 - **Kanav:** integrate code from Kanav/Vrinda/Tharushi into the app; push integrated branch and create PR; begin lottery system (entrant status per event + waiting/approved/cancelled lists); work on US 1.5.1.  
 - **Tharushi:** poster uploading; QR code functionality; responsible for all deliverables except UML.  
