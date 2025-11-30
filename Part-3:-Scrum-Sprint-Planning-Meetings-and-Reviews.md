@@ -89,3 +89,57 @@
 
 **Current system state**
 - Stable prototype with CI; ~50% requirement coverage and live Firestore backend.
+
+
+
+## Nov 18 – Workflow Enforcement
+
+- All communication must happen on the course server.
+- Team members must announce “I’m working on ___” before starting tasks.
+
+### Git workflow:
+- Pull from **main** -> update your branch -> fix merge conflicts.
+- Implement the user story -> commit -> create PR.
+- Get one teammate to review -> merge to **main** -> announce completion.
+
+### Demo reminders:
+- Add TA to Firebase and remove old Firebase data before demo.
+- Fix invite flow (should not auto accept).
+- Ensure profile deletion still leaves the app functional.
+- Connect notification logic (selected/not selected; opt-in/opt-out).
+- Connect total entrants count to UI.
+- Admin functionality exists but must be integrated into UI.
+- Tests, UML, and storyboards must be continuously updated.
+- Backlog must have labels, assignments, and clear statuses.
+
+### Nov 18 – Individual Responsibilities:
+- **Vrinda:** review Kanav’s PR and push to main; implement notifications (selected/not selected, opt-in/opt-out); update backlog.  
+- **Kanav:** integrate code from Kanav/Vrinda/Tharushi into the app; push integrated branch and create PR; begin lottery system (entrant status per event + waiting/approved/cancelled lists); work on US 1.5.1.  
+- **Tharushi:** poster uploading; QR code functionality; responsible for all deliverables except UML.  
+- **Manas:** admin functionality work.  
+- **Kabir:** admin functionality work.  
+- **Pratyush:** user stories 1.5.4, 2.6.2, 2.6.1, 2.6.3.
+
+
+## Nov 25 – Final Prep
+
+### 8 remaining user stories.
+
+### Demo structure:
+- **1 min** setup  
+- **3 min** presentation  
+- **1 min** Q&A  
+- Must demonstrate Entrant, Organizer, and Admin flows.
+- Plan device switching/emulator setup; practice the full demo beforehand.
+
+### Sprint assignments for this week:
+- **Vrinda:** tests, UML updates, merge conflict resolution, UI, US 1.1.4  
+- **Kanav:** map (2.2.2), invited list/CSV export (2.2.3)  
+- **Tharushi:** UI with Vrinda, poster upload + QR (ongoing)  
+- **Kabir:** notifications decline flow (1.5.3), wiki updates  
+- **Manas:** admin stories (2.2.1), CI integration  
+- **Pratyush:** entrant flows (1.1.2 and linked stories)  
+
+- Everyone is responsible for their own comments, Javadocs, and tests.
+- Review backlog + Excel sheet and assign yourself to the appropriate items.
+
