@@ -1,4 +1,4 @@
-This page contains a chronological archive of all meeting minutes for the Cypher Events project. Each entry documents team discussions, decisions, blockers, action items, and progress updates across sprints. Keeping this information in one centralized location will ensure transparency, traceability, and alignment with Agile/Scrum practices taught in CMPUT 301.
+This page contains a chronological archive of all meeting minutes for the Cypher Events project. Each entry documents team discussions, decisions, action items, and progress updates across sprints. Keeping this information in one centralized location will ensure transparency, traceability, and alignment with Agile/Scrum practices taught in CMPUT 301.
 
 
 ## October 14
